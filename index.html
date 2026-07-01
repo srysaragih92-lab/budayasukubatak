@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Pembelajaran Interaktif - Mengenal Budaya Suku Batak Kelas X SMA</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom scrollbar style */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111827;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #dc2626;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #991b1b;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex items-center justify-center p-2 sm:p-4 font-sans">
+
+    <!-- Container Utama Mockup 16:9 -->
+    <div class="w-full max-w-7xl aspect-[16/9] bg-slate-900 rounded-3xl border border-slate-850 shadow-2xl flex flex-col overflow-hidden relative">
+        
+        <!-- Header Identitas & Judul -->
+        <header class="bg-gradient-to-r from-red-950 via-slate-950 to-slate-950 px-6 py-3 border-b border-slate-800 flex justify-between items-center z-10">
+            <div class="flex items-center gap-3">
+                <div class="bg-red-700 text-white p-2 rounded-lg flex items-center justify-center shadow-lg border border-red-500/30">
+                    <i data-lucide="crown" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h1 class="text-base sm:text-lg font-extrabold tracking-wide uppercase bg-gradient-to-r from-red-400 via-amber-200 to-red-400 bg-clip-text text-transparent">
+                        Mengenal Budaya Suku Batak
+                    </h1>
+                    <p class="text-[10px] sm:text-xs text-slate-400">Pendidikan Seni Budaya & Geografi Kelas X • Fase E</p>
+                </div>
+            </div>
+            
+            <div class="text-right hidden md:block">
+                <p class="text-xs font-semibold text-slate-300">Penyusun: <span class="text-red-400 font-bold">Sry Eloni Saragih, S.Kom.</span></p>
+                <p class="text-[10px] text-slate-400">SMAN 1 Percut Sei Tuan</p>
+            </div>
+        </header>
+
+        <!-- Main Body Grid Split (Left Info & Right 3D Embed) -->
+        <div class="flex-1 grid grid-cols-12 overflow-hidden">
+            
+            <!-- SEPARUH KIRI: Konten Pembelajaran & Evaluasi (50% Lebar / 6 Kolom) -->
+            <div class="col-span-12 lg:col-span-6 flex flex-col border-r border-slate-800 bg-slate-900/40 backdrop-blur-md overflow-hidden">
+                
+                <!-- Tab Menu Navigasi Utama -->
+                <div class="flex border-b border-slate-800 bg-slate-950/80 p-2 gap-1 text-sm">
+                    <button id="btn-tujuan" onclick="switchTab('tujuan')" class="flex-1 py-2 px-3 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-2 bg-red-600/20 text-red-400 border border-red-500/30">
+                        <i data-lucide="compass" class="w-4 h-4"></i>
+                        <span class="hidden sm:inline">Tujuan</span>
+                    </button>
+                    <button id="btn-materi" onclick="switchTab('materi')" class="flex-1 py-2 px-3 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-2 text-slate-400 hover:text-slate-200">
+                        <i data-lucide="library" class="w-4 h-4"></i>
+                        <span class="hidden sm:inline">Materi Budaya</span>
+                    </button>
+                    <button id="btn-evaluasi" onclick="switchTab('evaluasi')" class="flex-1 py-2 px-3 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-2 text-slate-400 hover:text-slate-200">
+                        <i data-lucide="clipboard-check" class="w-4 h-4"></i>
+                        <span class="hidden sm:inline">Evaluasi Kuis</span>
+                    </button>
+                </div>
+
+                <!-- Konten Container (Scrollable) -->
+                <div class="flex-1 overflow-y-auto p-5 space-y-4">
+                    
+                    <!-- TAB 1: TUJUAN PEMBELAJARAN -->
+                    <div id="tab-tujuan" class="space-y-4 transition-opacity duration-300">
+                        <div class="bg-gradient-to-r from-red-950/30 to-slate-900 border border-red-900/30 rounded-2xl p-4">
+                            <h3 class="text-xs font-semibold uppercase tracking-wider text-red-400 mb-1.5 flex items-center gap-1.5">
+                                <i data-lucide="award" class="w-4 h-4 text-amber-400"></i> Capaian Pembelajaran (CP)
+                            </h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Peserta didik mampu menganalisis keanekaragaman budaya bangsa, memahami nilai-nilai luhur kearifan lokal suku Batak, serta melestarikannya sebagai identitas nasional dalam kerangka kebinakaan global di era modern.
+                            </p>
+                        </div>
+
+                        <h3 class="text-sm sm:text-base font-bold text-slate-200 flex items-center gap-2">
+                            <span class="w-1.5 h-6 bg-red-600 rounded"></span>
+                            Tujuan Pembelajaran (TP)
+                        </h3>
+                        
+                        <div class="space-y-2.5 text-xs">
+                            <div class="flex gap-3 bg-slate-950/40 p-3 rounded-xl border border-slate-800/60 hover:border-slate-850 transition">
+                                <div class="bg-red-950 text-red-400 w-6 h-6 rounded-lg flex items-center justify-center shrink-0 font-bold border border-red-900/30 text-[11px]">1</div>
+                                <p class="text-slate-300 leading-relaxed">Peserta didik mampu menguraikan falsafah kekerabatan masyarakat adat Batak yaitu <strong class="text-amber-400">Dalihan Na Tolu</strong> beserta implementasinya dalam kehidupan sosial secara harmonis.</p>
+                            </div>
+                            <div class="flex gap-3 bg-slate-950/40 p-3 rounded-xl border border-slate-800/60 hover:border-slate-855 transition">
+                                <div class="bg-red-950 text-red-400 w-6 h-6 rounded-lg flex items-center justify-center shrink-0 font-bold border border-red-900/30 text-[11px]">2</div>
+                                <p class="text-slate-300 leading-relaxed">Peserta didik dapat mengidentifikasi struktur arsitektur <strong class="text-amber-400">Rumah Bolon</strong>, seni kerajinan tenun <strong class="text-amber-400">Ulos</strong>, serta makna filosofis ornamen ukiran <strong class="text-amber-400">Gorga Batak</strong>.</p>
+                            </div>
+                            <div class="flex gap-3 bg-slate-950/40 p-3 rounded-xl border border-slate-800/60 hover:border-slate-855 transition">
+                                <div class="bg-red-950 text-red-400 w-6 h-6 rounded-lg flex items-center justify-center shrink-0 font-bold border border-red-900/30 text-[11px]">3</div>
+                                <p class="text-slate-300 leading-relaxed">Peserta didik mampu mengapresiasi dan menganalisis fungsi tari tradisional <strong class="text-amber-400">Tortor</strong> dan ansambel musik <strong class="text-amber-400">Gondang Sabangunan</strong> dalam upacara adat ritual Batak.</p>
+                            </div>
+                        </div>
+
+                        <!-- Petunjuk Interaksi Suku Batak -->
+                        <div class="mt-4 p-3 bg-amber-950/20 border border-amber-900/30 rounded-xl flex gap-3 items-start">
+                            <i data-lucide="help-circle" class="w-5 h-5 text-amber-500 shrink-0 mt-0.5"></i>
+                            <p class="text-[11px] text-amber-300/90 leading-relaxed">
+                                <strong>Horas!</strong> Sebelum memulai kuis evaluasi, silakan baca materi budaya Batak melalui tab navigasi di atas dan telusuri visualisasi model 3D/AR interaktif warisan budaya Batak di sisi kanan layar.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- TAB 2: URAIAN MATERI (INTERAKTIF DENGAN SUB-TAB) -->
+                    <div id="tab-materi" class="hidden space-y-4 transition-opacity duration-300">
+                        <!-- Sub-Navigation Materi Budaya -->
+                        <div class="flex gap-1.5 bg-slate-950/60 p-1.5 rounded-xl text-[11px] sm:text-xs">
+                            <button id="sub-btn-materi1" onclick="switchSubMateri(1)" class="flex-1 py-1.5 px-1 rounded-lg bg-red-600/30 border border-red-500/20 text-white font-medium">1. Dalihan Na Tolu</button>
+                            <button id="sub-btn-materi2" onclick="switchSubMateri(2)" class="flex-1 py-1.5 px-1 rounded-lg text-slate-400 hover:text-white">2. Seni Tari & Alat Musik</button>
+                            <button id="sub-btn-materi3" onclick="switchSubMateri(3)" class="flex-1 py-1.5 px-1 rounded-lg text-slate-400 hover:text-white">3. Rumah Adat & Ulos</button>
+                        </div>
+
+                        <!-- Sub Materi Content 1 -->
+                        <div id="sub-materi-1" class="space-y-3">
+                            <h4 class="text-sm font-bold text-red-400 flex items-center gap-1.5">
+                                <i data-lucide="users" class="w-4 h-4 text-red-500"></i> Filosofi Hidup: Dalihan Na Tolu
+                            </h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                <strong class="text-white">Dalihan Na Tolu</strong> (Tungku yang Tiga) adalah sistem kekerabatan dan falsafah hidup yang mendasari struktur sosial kemasyarakatan suku Batak Toba. Falsafah ini menuntut keharmonisan hubungan antara tiga pilar utama keluarga:
+                            </p>
+                            <div class="space-y-2 mt-2">
+                                <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800">
+                                    <span class="text-xs font-bold text-amber-400">1. Somba Marhula-hula</span>
+                                    <p class="text-[10px] text-slate-300 mt-0.5">Sikap hormat dan sembah kepada keluarga pihak istri yang dipandang sebagai pemberi berkah hidup (*mual ni pasu-pasu*).</p>
+                                </div>
+                                <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800">
+                                    <span class="text-xs font-bold text-amber-400">2. Manat Mardongan Tubu</span>
+                                    <p class="text-[10px] text-slate-300 mt-0.5">Sikap hati-hati, bijak, dan penuh persaudaraan terhadap teman semarga (*dongan sabutuha*) agar terhindar dari konflik internal.</p>
+                                </div>
+                                <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800">
+                                    <span class="text-xs font-bold text-amber-400">3. Elek Marboru</span>
+                                    <p class="text-[10px] text-slate-300 mt-0.5">Sikap membujuk, mengayomi, menyayangi, dan penuh kasih sayang kepada pihak keluarga yang menerima anak perempuan (pihak menantu).</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sub Materi Content 2 -->
+                        <div id="sub-materi-2" class="hidden space-y-3">
+                            <h4 class="text-sm font-bold text-red-400 flex items-center gap-1.5">
+                                <i data-lucide="music" class="w-4 h-4 text-red-500"></i> Seni Tari Tortor & Musik Gondang
+                            </h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                <strong class="text-white">Tari Tortor</strong> bukan sekadar seni tari pertunjukan hiburan, melainkan bagian integral dari ritus keagamaan, penyembahan, dan media komunikasi spiritual masyarakat Batak sejak masa leluhur.
+                            </p>
+                            <div class="bg-slate-950/60 p-3 rounded-lg border border-slate-800 space-y-2">
+                                <span class="text-red-400 font-bold text-xs uppercase block">Gondang Sabangunan & Taganing</span>
+                                <p class="text-[11px] text-slate-300 leading-relaxed">
+                                    Tari Tortor ditarikan dengan iringan ansambel musik tradisional <strong class="text-amber-400">Gondang Sabangunan</strong>. Alat musik terpentingnya adalah <strong class="text-amber-400">Taganing</strong> (satu set gendang melodis berkepala tunggal berjumlah 5 buah) yang dimainkan bersama dengan Sarune Bolon, Ogung (gong), dan Hesek.
+                                </p>
+                            </div>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Penari Tortor (*panortor*) menggunakan pakaian adat berupa Ulos dan menarikan gerakan melambai hormat dengan posisi tangan yang khas menghadap ke arah depan atau atas (*menyembah*).
+                            </p>
+                        </div>
+
+                        <!-- Sub Materi Content 3 -->
+                        <div id="sub-materi-3" class="hidden space-y-3">
+                            <h4 class="text-sm font-bold text-red-400 flex items-center gap-1.5">
+                                <i data-lucide="home" class="w-4 h-4 text-red-500"></i> Rumah Bolon, Ulos & Ornamen Gorga
+                            </h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Rumah adat masyarakat Batak Toba disebut <strong class="text-white">Rumah Bolon</strong> (Ruma Jabu). Rumah panggung berbahan kayu kokoh tanpa paku ini memiliki atap berbentuk melengkung menyerupai punggung kerbau atau haluan kapal.
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
+                                <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800">
+                                    <span class="font-bold text-amber-400 text-xs block">Kain Ulos</span>
+                                    <p class="text-[10px] text-slate-400 mt-1">Kain tenun sakral khas Batak yang melambangkan kehangatan, kasih sayang, restu hidup, dan status sosial.</p>
+                                </div>
+                                <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800">
+                                    <span class="font-bold text-amber-400 text-xs block">Seni Ukir Gorga</span>
+                                    <p class="text-[10px] text-slate-400 mt-1">Ukiran kayu khas Batak dengan tiga warna utama (*merah, hitam, putih*) bermotif cicak, kerbau, dan sulur tumbuhan.</p>
+                                </div>
+                            </div>
+                            <p class="text-[11px] text-slate-400 italic bg-slate-950/60 p-2 rounded-lg border border-slate-800 text-center">
+                                *Gunakan panel 3D interaktif di samping untuk mengamati miniatur adat Batak!
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- TAB 3: EVALUASI (10 SOAL PG INTERAKTIF) -->
+                    <div id="tab-evaluasi" class="hidden space-y-4 transition-opacity duration-300">
+                        
+                        <!-- Quiz Progress Bar & Control -->
+                        <div class="flex justify-between items-center bg-slate-950 p-2.5 rounded-xl border border-slate-850">
+                            <div class="text-xs text-slate-400">
+                                Soal ke: <span id="quiz-progress-text" class="text-red-400 font-bold">1 / 10</span>
+                            </div>
+                            <div class="flex gap-1">
+                                <button onclick="prevQuestion()" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 disabled:opacity-30 disabled:cursor-not-allowed transition" id="btn-quiz-prev">
+                                    <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                                </button>
+                                <button onclick="nextQuestion()" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 disabled:opacity-30 disabled:cursor-not-allowed transition" id="btn-quiz-next">
+                                    <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Card Soal Aktif -->
+                        <div id="quiz-card" class="bg-slate-950/20 p-4 rounded-2xl border border-slate-850 space-y-4">
+                            <p id="quiz-question" class="text-xs sm:text-sm font-semibold text-slate-200 leading-relaxed min-h-[55px]">
+                                Memuat pertanyaan evaluasi budaya Batak...
+                            </p>
+                            
+                            <!-- Opsi Jawaban (A-E) -->
+                            <div id="quiz-options" class="space-y-2">
+                                <!-- Generated Dynamically -->
+                            </div>
+                        </div>
+
+                        <!-- Feedback / Result Area -->
+                        <div id="quiz-result-box" class="hidden p-4 rounded-xl border text-center space-y-3">
+                            <h4 class="font-extrabold text-sm" id="result-title">Hasil Evaluasi Budaya Batak</h4>
+                            <p class="text-xs text-slate-300" id="result-description"></p>
+                            <div class="text-2xl font-black" id="result-score">0 / 100</div>
+                            <button onclick="resetQuiz()" class="px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-lg text-xs font-bold transition flex items-center justify-center gap-2 mx-auto">
+                                <i data-lucide="refresh-cw" class="w-4 h-4"></i> Ulangi Kuis
+                            </button>
+                        </div>
+
+                        <!-- Action Submit Button -->
+                        <div class="flex justify-end pt-1">
+                            <button id="btn-submit-quiz" onclick="submitQuiz()" class="w-full sm:w-auto px-5 py-2.5 bg-gradient-to-r from-red-600 to-amber-600 hover:from-red-700 hover:to-amber-750 text-white rounded-xl text-xs font-bold shadow-lg shadow-red-950/30 transition flex items-center justify-center gap-2">
+                                <i data-lucide="send" class="w-4 h-4"></i> Kirim Semua Jawaban
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Footer Separuh Kiri (Metadata) -->
+                <div class="px-5 py-2.5 bg-slate-950/80 border-t border-slate-800 flex justify-between items-center text-[10px] text-slate-500">
+                    <span>Mockup Platform v2.0 • Budaya Batak</span>
+                    <span>© SMAN 1 Percut Sei Tuan</span>
+                </div>
+            </div>
+
+            <!-- SEPARUH KANAN: Fitur Simulasi Budaya Suku Batak 3D/AR (50% Lebar / 6 Kolom) -->
+            <div class="col-span-12 lg:col-span-6 h-full flex flex-col bg-slate-950 relative">
+                <!-- Simulasi Header Bar -->
+                <div class="absolute top-3 left-3 z-20 flex gap-2">
+                    <span class="bg-red-600/90 backdrop-blur text-white px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider flex items-center gap-1 shadow-lg">
+                        <span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
+                        Simulasi 3D/AR Aktif
+                    </span>
+                    <span class="bg-slate-900/95 backdrop-blur text-slate-300 px-2.5 py-1 rounded-full text-[10px] font-semibold border border-slate-800 shadow-lg">
+                        Assemblr Edu Embed
+                    </span>
+                </div>
+
+                <!-- Iframe Container Full -->
+                <div class="flex-1 w-full h-full p-0 overflow-hidden relative">
+                    <!-- Assemblr Edu IFrame -->
+                    <iframe 
+                        src='https://viewer.assemblrworld.com/Embed/-krF8XTkeGnGHrvmonf2' 
+                        allow="camera; microphone; gyroscope; accelerometer; magnetometer; xr-spatial-tracking; fullscreen" 
+                        allowFullScreen
+                        class="w-full h-full border-0 bg-slate-950"
+                        title="3D Batak Culture Model">
+                    </iframe>
+                </div>
+
+                <!-- Interactive Floating Hint -->
+                <div class="absolute bottom-4 right-4 z-20 bg-slate-900/90 backdrop-blur p-3 rounded-xl border border-slate-800 max-w-xs shadow-xl hidden sm:block">
+                    <p class="text-[10px] text-slate-300 leading-normal">
+                        <strong class="text-red-400">Navigasi Budaya 3D:</strong> Klik & seret mouse untuk merotasi artefak Batak. Gunakan scroll untuk memperbesar. Akses fitur AR lewat aplikasi seluler.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Script Konten & Kuis -->
+    <script>
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        // Data 10 Soal Evaluasi Pilgan (Masing-masing 5 opsi, 1 jawaban benar)
+        const questions = [
+            {
+                id: 1,
+                question: "1. Falsafah kemasyarakatan yang mendasari tatanan kekerabatan dan hubungan kekeluargaan dalam adat Batak Toba disebut...",
+                options: ["A. Rumah Bolon", "B. Dalihan Na Tolu", "C. Gondang Sabangunan", "D. Mangokal Holi", "E. Banua Tonga"],
+                correct: 1 // Indeks B (Dalihan Na Tolu)
+            },
+            {
+                id: 2,
+                question: "2. Kerabat laki-laki satu marga atau saudara sekandung laki-laki dalam pilar Dalihan Na Tolu disebut dengan...",
+                options: ["A. Hula-hula", "B. Boru", "C. Dongan Tubu / Sabutuha", "D. Anak", "E. Amang"],
+                correct: 2 // Indeks C (Dongan Tubu / Sabutuha)
+            },
+            {
+                id: 3,
+                question: "3. Kain tenun tradisional khas Batak yang bernilai sakral dan melambangkan ikatan kasih sayang serta kehangatan restu adalah...",
+                options: ["A. Songket", "B. Batik Batak", "C. Lurik", "D. Ulos", "E. Sasirangan"],
+                correct: 3 // Indeks D (Ulos)
+            },
+            {
+                id: 4,
+                question: "4. Tari upacara sakral dan ritual khas masyarakat Batak yang ditarikan dengan iringan Gondang Sabangunan disebut...",
+                options: ["A. Tari Tor-Tor", "B. Tari Saman", "C. Tari Serampang Dua Belas", "D. Tari Jaipong", "E. Tari Piring"],
+                correct: 0 // Indeks A (Tari Tor-Tor)
+            },
+            {
+                id: 5,
+                question: "5. Alat musik melodis pembawa melodi utama dalam Gondang Sabangunan berupa set gendang berukuran berbeda yang ditata berjejer disebut...",
+                options: ["A. Ogung", "B. Taganing", "C. Sarune Bolon", "D. Hesek", "E. Kulintang"],
+                correct: 1 // Indeks B (Taganing)
+            },
+            {
+                id: 6,
+                question: "6. Rumah adat khas suku Batak Toba yang berbentuk rumah panggung dengan konstruksi kayu tanpa paku dan atap melengkung mirip tanduk kerbau bernama...",
+                options: ["A. Rumah Gadang", "B. Rumah Joglo", "C. Rumah Bolon", "D. Rumah Tongkonan", "E. Rumah Lamin"],
+                correct: 2 // Indeks C (Rumah Bolon)
+            },
+            {
+                id: 7,
+                question: "7. Ornamen seni ukir khas suku Batak Toba yang menghiasi dinding luar Rumah Bolon dengan komposisi tiga warna dominan (merah, hitam, putih) dinamakan...",
+                options: ["A. Ukiran Jepara", "B. Gorga", "C. Songket", "D. Ulos", "E. Aksara Batak"],
+                correct: 1 // Indeks B (Gorga)
+            },
+            {
+                id: 8,
+                question: "8. Dalam ornamen tradisional Gorga Batak, terdapat motif binatang cicak (Boraspati). Secara filosofis, motif cicak tersebut melambangkan...",
+                options: ["A. Kekayaan alam dan kesuburan", "B. Adaptasi, kebijaksanaan, dan perlindungan bagi pemilik rumah", "C. Keberanian berperang", "D. Lambang kekuasaan raja raja", "E. Ketenangan jiwa masyarakat pedesaan"],
+                correct: 1 // Indeks B (Adaptasi, kebijaksanaan, dan perlindungan bagi pemilik rumah)
+            },
+            {
+                id: 9,
+                question: "9. Upacara adat sakral pemindahan tulang belulang leluhur ke tugu peringatan yang tinggi sebagai bentuk penghormatan marga disebut...",
+                options: ["A. Mangokal Holi", "B. Marari Sabtu", "C. Sulang-Sulang Pahae", "D. Tardidi", "E. Paulak Une"],
+                correct: 0 // Indeks A (Mangokal Holi)
+            },
+            {
+                id: 10,
+                question: "10. Suku Batak memiliki aksara tradisional sendiri yang digunakan untuk menulis naskah kuno pada kulit kayu (pustaha). Aksara tersebut dinamakan...",
+                options: ["A. Surat Batak", "B. Aksara Jawa", "C. Lontara", "D. Aksara Bali", "E. Pallawa"],
+                correct: 0 // Indeks A (Surat Batak)
+            }
+        ];
+
+        // State variables untuk kuis & materi
+        let currentQuestionIndex = 0;
+        let selectedAnswers = Array(10).fill(null);
+        let quizSubmitted = false;
+
+        // Mengatur perpindahan Tab Utama
+        function switchTab(tabName) {
+            const tabs = ['tujuan', 'materi', 'evaluasi'];
+            tabs.forEach(tab => {
+                const element = document.getElementById(`tab-${tab}`);
+                const btn = document.getElementById(`btn-${tab}`);
+                if (tab === tabName) {
+                    element.classList.remove('hidden');
+                    btn.classList.add('bg-red-600/20', 'text-red-400', 'border', 'border-red-500/30');
+                    btn.classList.remove('text-slate-400');
+                } else {
+                    element.classList.add('hidden');
+                    btn.classList.remove('bg-red-600/20', 'text-red-400', 'border', 'border-red-500/30');
+                    btn.classList.add('text-slate-400');
+                }
+            });
+        }
+
+        // Mengatur perpindahan Sub-Materi (Tab Kecil di Tab Materi)
+        function switchSubMateri(index) {
+            for (let i = 1; i <= 3; i++) {
+                const subMateri = document.getElementById(`sub-materi-${i}`);
+                const subBtn = document.getElementById(`sub-btn-materi${i}`);
+                if (i === index) {
+                    subMateri.classList.remove('hidden');
+                    subBtn.classList.add('bg-red-600/30', 'text-white', 'border', 'border-red-500/20');
+                    subBtn.classList.remove('text-slate-400');
+                } else {
+                    subMateri.classList.add('hidden');
+                    subBtn.classList.remove('bg-red-600/30', 'text-white', 'border', 'border-red-500/20');
+                    subBtn.classList.add('text-slate-400');
+                }
+            }
+        }
+
+        // Render soal evaluasi yang sedang aktif
+        function renderQuestion() {
+            const q = questions[currentQuestionIndex];
+            const qProgressText = document.getElementById('quiz-progress-text');
+            const qQuestion = document.getElementById('quiz-question');
+            const qOptions = document.getElementById('quiz-options');
+            
+            qProgressText.textContent = `${currentQuestionIndex + 1} / 10`;
+            qQuestion.textContent = q.question;
+            qOptions.innerHTML = '';
+
+            q.options.forEach((opt, idx) => {
+                const isSelected = selectedAnswers[currentQuestionIndex] === idx;
+                let optClass = "w-full text-left p-3 rounded-xl border text-xs font-medium transition flex items-center gap-3 ";
+                
+                if (quizSubmitted) {
+                    // Jika sudah disubmit, tampilkan warna kunci jawaban
+                    if (idx === q.correct) {
+                        optClass += "bg-emerald-950/40 border-emerald-500 text-emerald-400 cursor-default";
+                    } else if (isSelected && isSelected !== (idx === q.correct)) {
+                        optClass += "bg-rose-950/40 border-rose-500 text-rose-400 cursor-default";
+                    } else {
+                        optClass += "bg-slate-900/40 border-slate-800 text-slate-500 cursor-default";
+                    }
+                } else {
+                    // Jika belum disubmit, beri efek hover dan klik biasa
+                    if (isSelected) {
+                        optClass += "bg-red-950/40 border-red-500 text-red-400 shadow-md shadow-red-950/10";
+                    } else {
+                        optClass += "bg-slate-900/60 border-slate-800 text-slate-300 hover:bg-slate-800/80 hover:border-slate-700";
+                    }
+                }
+
+                const button = document.createElement('button');
+                button.className = optClass;
+                button.disabled = quizSubmitted;
+                button.onclick = () => selectOption(idx);
+                
+                // Tambahkan tanda visual ceklis / silang jika sudah disubmit
+                let statusIcon = '';
+                if (quizSubmitted) {
+                    if (idx === q.correct) {
+                        statusIcon = '<i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>';
+                    } else if (isSelected) {
+                        statusIcon = '<i data-lucide="x" class="w-4 h-4 text-rose-400 shrink-0"></i>';
+                    } else {
+                        statusIcon = '<span class="w-4 h-4 rounded-full border border-slate-700 shrink-0 inline-block"></span>';
+                    }
+                } else {
+                    statusIcon = isSelected 
+                        ? '<span class="w-4 h-4 rounded-full bg-red-500 flex items-center justify-center shrink-0"><span class="w-1.5 h-1.5 bg-white rounded-full"></span></span>' 
+                        : '<span class="w-4 h-4 rounded-full border border-slate-700 shrink-0 inline-block"></span>';
+                }
+
+                button.innerHTML = `${statusIcon} <span>${opt}</span>`;
+                qOptions.appendChild(button);
+            });
+
+            // Update disabled state tombol Prev/Next
+            document.getElementById('btn-quiz-prev').disabled = currentQuestionIndex === 0;
+            document.getElementById('btn-quiz-next').disabled = currentQuestionIndex === questions.length - 1;
+            
+            lucide.createIcons();
+        }
+
+        // Fungsi memilih opsi jawaban
+        function selectOption(optionIndex) {
+            if (quizSubmitted) return;
+            selectedAnswers[currentQuestionIndex] = optionIndex;
+            renderQuestion();
+        }
+
+        // Navigasi soal berikutnya
+        function nextQuestion() {
+            if (currentQuestionIndex < questions.length - 1) {
+                currentQuestionIndex++;
+                renderQuestion();
+            }
+        }
+
+        // Navigasi soal sebelumnya
+        function prevQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                renderQuestion();
+            }
+        }
+
+        // Kalkulasi skor akhir & feedback
+        function submitQuiz() {
+            // Cek apakah ada soal yang belum dikerjakan
+            const unanswaredCount = selectedAnswers.filter(ans => ans === null).length;
+            if (unanswaredCount > 0 && !confirm(`Ada ${unanswaredCount} soal yang belum Anda jawab. Apakah Anda yakin ingin mengirim semua jawaban sekarang?`)) {
+                return;
+            }
+
+            quizSubmitted = true;
+            let score = 0;
+            selectedAnswers.forEach((ans, idx) => {
+                if (ans === questions[idx].correct) {
+                    score += 10; // Setiap jawaban benar bernilai 10
+                }
+            });
+
+            // Render hasil kuis
+            const resultBox = document.getElementById('quiz-result-box');
+            const resultTitle = document.getElementById('result-title');
+            const resultDesc = document.getElementById('result-description');
+            const resultScore = document.getElementById('result-score');
+            const btnSubmit = document.getElementById('btn-submit-quiz');
+
+            resultBox.classList.remove('hidden');
+            btnSubmit.classList.add('hidden');
+
+            resultScore.textContent = `${score} / 100`;
+
+            if (score >= 80) {
+                resultBox.className = "p-4 rounded-xl border text-center space-y-3 bg-emerald-950/20 border-emerald-900/40 text-emerald-400";
+                resultTitle.textContent = "Horas! Luar Biasa (Kompeten)";
+                resultDesc.textContent = "Selamat! Anda telah memahami aspek kearifan lokal & budaya suku Batak dengan sangat baik.";
+            } else if (score >= 60) {
+                resultBox.className = "p-4 rounded-xl border text-center space-y-3 bg-amber-950/20 border-amber-900/40 text-amber-400";
+                resultTitle.textContent = "Cukup Baik! Butuh Sedikit Ulasan";
+                resultDesc.textContent = "Anda cukup menguasai materi ini. Silakan baca lagi detail makna filosofis kain Ulos dan Dalihan Na Tolu.";
+            } else {
+                resultBox.className = "p-4 rounded-xl border text-center space-y-3 bg-rose-950/20 border-rose-900/40 text-rose-400";
+                resultTitle.textContent = "Butuh Belajar Lagi";
+                resultDesc.textContent = "Semangat! Silakan pelajari ulang materi budaya Batak melalui sub-tab di atas dan coba lagi.";
+            }
+
+            // Kembalikan ke soal indeks pertama untuk melihat koreksi jawaban
+            currentQuestionIndex = 0;
+            renderQuestion();
+            lucide.createIcons();
+        }
+
+        // Reset kuis kembali seperti semula
+        function resetQuiz() {
+            currentQuestionIndex = 0;
+            selectedAnswers = Array(10).fill(null);
+            quizSubmitted = false;
+
+            document.getElementById('quiz-result-box').classList.add('hidden');
+            document.getElementById('btn-submit-quiz').classList.remove('hidden');
+
+            renderQuestion();
+        }
+
+        // Panggil render kuis pertama kali saat halaman dibuka
+        window.onload = function() {
+            renderQuestion();
+        };
+    </script>
+</body>
+</html>
